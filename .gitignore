@@ -1,0 +1,85 @@
+# Large Datasets
+dataset/
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# Extracted Frames and Preprocessed Data
+extracted_frames/
+extracted_frames_preprocessed/
+
+# Anomaly and Output Results
+saved_anomalies/
+saved_behavior_anomalies/
+outputs/
+*.csv
+*.json
+
+# Python Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+Thumbs.db
+.DS_Store
+.env
+.env.local
+
+# Temporary and Log Files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.cache
+
+# Large Model Files (keep only source code versions)
+*.pkl
+*.pickle
+*.h5
+*.pth
+*.weights
+models/*.pkl
+models/*.pickle
+
+# Keep these important files
+!models/behavior_features.npy
+!models/features.npy
+!src/yolov8n.pt
